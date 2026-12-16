@@ -145,7 +145,7 @@ return (
 
         <p className="mt-4 text-center text-xs text-(--brand-muted)">
           Don’t have an account{" "}
-          <a href="/signup" className="font-medium text-(--brand-text) hover:opacity-80">
+          <a href="/register" className="font-medium text-(--brand-text) hover:opacity-80">
             Create one
           </a>
         </p>

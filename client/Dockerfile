@@ -19,7 +19,7 @@
     \n\
       # Proxy API calls to the backend service defined in docker-compose (service name: server)\n\
       location /api/ {\n\
-        proxy_pass http://server:3001/;\n\
+        proxy_pass http://server:3001;\n\
         proxy_http_version 1.1;\n\
         proxy_set_header Upgrade \$http_upgrade;\n\
         proxy_set_header Connection 'upgrade';\n\
